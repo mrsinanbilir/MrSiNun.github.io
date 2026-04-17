@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0a0f1c" />
+  <meta name="description" content="Sinan Bilir | Personal Portfolio" />
+  <title>Sinan Bilir | Personal Portfolio</title>
+  <style>
+    :root{--bg:#0a0f1c;--bg2:#11192c;--card:rgba(255,255,255,.05);--line:rgba(255,255,255,.12);--text:#eef4ff;--muted:#b3c0d9;--accent:#93b8ff;--accent2:#9ff0d0;--max:1180px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,Arial,sans-serif;background:radial-gradient(circle at top left,rgba(147,184,255,.16),transparent 30%),radial-gradient(circle at top right,rgba(159,240,208,.12),transparent 30%),linear-gradient(180deg,var(--bg),var(--bg2));color:var(--text);line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{max-width:var(--max);margin:0 auto;padding:0 18px 64px}.topbar{position:sticky;top:0;z-index:20;background:rgba(10,15,28,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{max-width:var(--max);margin:0 auto;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.brand{font-weight:800}.brand small{display:block;color:var(--muted);font-weight:600}.links{display:flex;gap:8px;flex-wrap:wrap}.links a,.toggle{padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:13px;color:var(--muted)}
+    .hero{padding:32px 0 18px}.heroCard,.sectionCard{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px}.heroCard h1{margin:12px 0 8px;font-size:clamp(2rem,4vw,3.8rem);line-height:1.05}.eyebrow{color:var(--muted);font-size:.95rem}.sub{font-size:1.08rem;color:var(--muted);max-width:900px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.btn{padding:11px 14px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.04);font-weight:700}.btn.primary{background:linear-gradient(135deg,rgba(147,184,255,.25),rgba(159,240,208,.18));color:var(--text)}
+    .pillrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.pill{padding:7px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);font-size:12.5px}
+    .grid2,.grid3{display:grid;gap:14px}.grid2{grid-template-columns:1.15fr .85fr}.grid3{grid-template-columns:repeat(3,1fr)}
+    h2{margin:0 0 12px;font-size:1.2rem}.section{margin-top:16px}.kvs{display:grid;grid-template-columns:170px 1fr;gap:8px 12px}.kvs div:nth-child(odd){color:var(--muted)}
+    .item{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:18px;padding:16px}.item h3{margin:0 0 6px;font-size:1.02rem}.meta{color:var(--muted);font-size:.92rem}.item p{margin:8px 0 0;color:var(--muted)} .item ul{margin:8px 0 0;padding-left:18px;color:var(--muted)} .item li{margin:4px 0}
+    footer{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+    @media (max-width:900px){.grid2,.grid3{grid-template-columns:1fr}.kvs{grid-template-columns:1fr}}
+    .light{--bg:#f6f8fc;--bg2:#eef3fb;--card:rgba(255,255,255,.86);--line:rgba(16,32,56,.10);--text:#102038;--muted:#5f7189;--accent:#2f62ff;--accent2:#0c9b84}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="nav">
+      <div class="brand">Sinan Bilir<small>Machine Learning Engineer (NLP & Generative AI) | Production-Grade AI Systems | MLOps & Cloud Automation</small></div>
+      <div class="links">
+        <a href="#about">About</a><a href="#details">Details</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+        <button class="toggle" onclick="document.documentElement.classList.toggle('light')">Toggle Theme</button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="heroCard">
+        <div class="eyebrow">London • ML Engineering • NLP & Generative AI</div>
+        <div class="actions">
+          <a class="btn primary" href="assets/docs/SinanBilir_CV.html">⬇ Download CV</a>
+          <a class="btn" href="#" onclick="window.print();return false;">⬇ Download Portfolio</a>
+        </div>
+        <div class="eyebrow">Applied AI • Data Engineering • Clinical Decision Support • London/Hybrid</div>
+        <h1>Trustworthy, auditable AI systems engineered for production delivery.</h1>
+        <p class="sub">End-to-end machine learning engineering spanning data engineering, model development, validation, deployment, monitoring, and continuous improvement, with focused capability in NLP, generative AI, and regulated decision-support workflows for healthcare settings.</p>
+        <div class="pillrow">
+          <span class="pill">Fairness & interpretability</span><span class="pill">Explainability (SHAP/LIME)</span><span class="pill">Calibrated probabilistic outputs</span><span class="pill">Cloud-native pipelines</span><span class="pill">CI/CD & MLOps</span><span class="pill">Clinician-facing applications</span><span class="pill">Azure ML</span>
+        </div>
+        <div class="actions">
+          <a class="btn" href="#projects">↘ Selected work</a><a class="btn" href="#impact">≋ Impact</a><a class="btn" href="#publications">⌁ Publications</a><a class="btn" href="#contact">@ Contact</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="details" class="section grid2">
+      <div class="sectionCard">
+        <h2>Identity & Contact</h2>
+        <div class="kvs">
+          <div>Title</div><div>Mr</div><div>Name</div><div>SINAN BILIR</div><div>Pronouns</div><div>He/Him</div><div>Mobile</div><div>+44 7376 964768</div><div>Email</div><div>mrsinanbilir@gmail.com</div><div>City/Region</div><div>Tottenham</div><div>Postcode</div><div>N17 6XA</div><div>County</div><div>Greater London</div><div>Country</div><div>UK</div><div>Languages</div><div>Turkish, English</div><div>LinkedIn</div><div>linkedin.com/in/sinanbilir</div><div>GitHub</div><div>github.com/MrSiNun</div>
+        </div>
+      </div>
+      <div class="sectionCard">
+        <h2>Availability & Work Eligibility</h2>
+        <div class="kvs">
+          <div>Location</div><div>Greater London</div><div>Notice period</div><div>1 Week</div><div>Current salary</div><div>~ £40,000 per annum</div><div>Expected salary</div><div>£45,000 per annum</div><div>Immigration</div><div>eVisa (Partner)</div><div>DOB</div><div>31 July 1992</div><div>Nationality</div><div>TUR</div><div>Valid from</div><div>20 June 2025</div><div>Valid until</div><div>26 December 2027</div><div>Eligibility</div><div>Eligible to apply for citizenship after this visa</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section sectionCard">
+      <h2>About</h2>
+      <div class="item">
+        <h3>Professional Summary</h3>
+        <div class="meta">NLP • Generative AI • Production ML</div>
+        <p>Machine Learning Engineer and Data Scientist specialising in natural language processing, generative AI, and production-grade machine learning systems, with a strong focus on fairness, interpretability, and real-world deployment. I lead NeoJan, an advanced AI decision-support platform for neonatal healthcare that integrates heterogeneous data sources and delivers calibrated, explainable predictions within a clinician-facing application. I work across data engineering, model development, validation, deployment, monitoring, and continuous improvement, with hands-on expertise in Azure ML, cloud-native pipelines, CI/CD, and MLOps practices.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section sectionCard">
+      <h2>Skills</h2>
+      <div class="grid3">
+        <div class="item"><h3>Languages (& Scripting)</h3><ul><li>Python</li><li>SQL</li><li>Bash</li><li>Flask</li><li>FastAPI</li><li>Genomics-oriented data processing</li></ul></div>
+        <div class="item"><h3>Machine Learning & AI</h3><ul><li>Scikit-Learn</li><li>XGBoost</li><li>LightGBM</li><li>TensorFlow</li><li>Keras</li><li>PyTorch</li><li>CNNs</li><li>RNNs</li><li>LSTMs</li><li>GANs</li><li>Autoencoders</li><li>Transfer Learning</li><li>SHAP</li><li>LIME</li></ul></div>
+        <div class="item"><h3>NLP & Generative AI</h3><ul><li>SpaCy</li><li>NLTK</li><li>Hugging Face Transformers</li><li>BERT</li><li>GPT-based architectures</li><li>Text classification</li><li>Semantic similarity</li><li>Topic modelling</li><li>Information extraction</li><li>Embedding pipelines</li><li>Prompt engineering</li></ul></div>
+        <div class="item"><h3>MLOps & Deployment</h3><ul><li>Docker</li><li>Kubernetes</li><li>MLflow</li><li>Airflow</li><li>TensorFlow Serving</li><li>CI/CD (GitHub Actions, Jenkins)</li><li>Model versioning</li><li>Monitoring</li><li>Retraining pipelines</li></ul></div>
+        <div class="item"><h3>Data Engineering & Cloud</h3><ul><li>MySQL</li><li>PostgreSQL</li><li>MongoDB</li><li>Apache Spark</li><li>Hadoop</li><li>Databricks</li><li>AWS</li><li>GCP</li><li>Azure ML</li></ul></div>
+        <div class="item"><h3>Visualisation, Tools & Metrics</h3><ul><li>Power BI</li><li>Tableau</li><li>Looker</li><li>Streamlit</li><li>Dash</li><li>Git</li><li>GitHub</li><li>Terraform</li><li>A/B Testing</li><li>ROC AUC</li><li>PR AUC</li><li>F1 Score</li><li>Brier Score</li><li>Calibration analysis</li></ul></div>
+      </div>
+    </section>
+
+    <section id="education" class="section sectionCard">
+      <h2>Education</h2>
+      <div class="grid2">
+        <div class="item"><h3>Master of Science — Data Science & Artificial Intelligence</h3><div class="meta">University of Liverpool • 05/2023–09/2026 (Expected)</div><p>Graduation score: First Class Honours. Key courses include Machine Learning in Practice, Deep Learning, Software Development in Practice, Databases and Information Systems, Math and Statistics for AI & Data Science, Cloud Computing, and Global Trends in Computer Science.</p></div>
+        <div class="item"><h3>Bachelor of Science — Industrial Engineering</h3><div class="meta">Dokuz Eylul University • 09/2011–08/2016</div><p>Thesis: Kanban and Pull Production System Design under Lean Management. Leadership: Regional Manager for ESTIEM, leading multiple international projects on business process optimisation and supply chain management.</p></div>
+      </div>
+    </section>
+
+    <section id="impact" class="section sectionCard">
+      <h2>Impact & Evidence</h2>
+      <div class="grid3">
+        <div class="item"><h3>NeoJan — Visual Evidence</h3><div class="meta">UI, pipeline, and explainability</div><p>Project visuals in the original portfolio covered a clinician-facing UI, an end-to-end pipeline, and SHAP-based explainability modules.</p></div>
+        <div class="item"><h3>Model Performance Figures</h3><div class="meta">ROC/PR and evaluation plots</div><p>The original version referenced PR curves, ROC curves, and pneumonia model performance figures for recruiter-friendly display.</p></div>
+        <div class="item"><h3>Selected outcomes</h3><ul><li>PR AUC 1.0 in NeoJan</li><li>20% increase in applications at Antal TECH Jobs</li><li>15% conversion or sales uplift across analytics and commercial roles</li></ul></div>
+      </div>
+    </section>
+
+    <section id="experience" class="section sectionCard">
+      <h2>Work Experience</h2>
+      <div class="grid2">
+        <div class="item"><h3>Lead Researcher — Machine Learning & AI Systems</h3><div class="meta">University of Liverpool School of Medicine & Computer Science Faculty Collaboration • Remote • 06/2025–Present</div><ul><li>I lead a pioneering biomedical AI project integrating multi-omics data with synthetic neonatal clinical datasets for neonatal jaundice prediction.</li><li>I design end-to-end healthcare machine learning pipelines and integrate SHAP-based explainability, Docker, CI/CD, and MLflow.</li><li>I build NeoJan, a clinician-facing Streamlit platform with structured ingestion, PCA visualisation, threshold tuning, and reporting.</li></ul></div>
+        <div class="item"><h3>Data Scientist (4 Months Contract)</h3><div class="meta">MGL Licensing • Remote • 02/2024–06/2024</div><ul><li>Customer segmentation using K-Means clustering.</li><li>Interactive dashboards for operational and strategic decision-making.</li><li>Real-time analytics pipelines and A/B testing to improve return on investment.</li></ul></div>
+        <div class="item"><h3>Data Scientist (Contractor at a Job Simulation)</h3><div class="meta">British Airways • Remote • 03/2024–05/2024</div><ul><li>Predictive analysis for customer bookings using Random Forest.</li><li>Exploratory data analysis, feature engineering, and stakeholder reporting.</li><li>Strong predictive accuracy with clear communication of insights.</li></ul></div>
+        <div class="item"><h3>Lead-Consultant in Sales & BI Operations</h3><div class="meta">Antal TECH Jobs • Hybrid in London • 08/2022–03/2023</div><ul><li>Built and deployed engagement models increasing applications by 20%.</li><li>Designed Power BI and SQL dashboards for recruitment and commercial decision-making.</li><li>Optimised marketing strategies through Google Analytics and A/B testing.</li></ul></div>
+        <div class="item"><h3>Business Intelligence Consultant (Freelancer)</h3><div class="meta">SB Sales and Marketing Consultancy • London • 02/2019–08/2022</div><ul><li>Delivered data-driven solutions for sales and marketing functions.</li><li>Predictive modelling in Python for forecasting and strategic planning.</li><li>Advanced SQL analysis for large-scale commercial datasets.</li></ul></div>
+        <div class="item"><h3>Sales and Marketing Engineer (Senior Sales Data Analyst)</h3><div class="meta">Ant Kalip M&G Group • Turkey • 02/2017–02/2019</div><ul><li>Analysed sales and operations data with SAP ERP and Excel, increasing sales efficiency by 15%.</li><li>Procurement and supply chain optimisation reduced lead times by 20%.</li><li>Power BI and Excel reporting improved decision-making and operational visibility.</li></ul></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section sectionCard">
+      <h2>Selected Projects</h2>
+      <div class="grid2">
+        <div class="item"><h3>NeoJan — Multi-Omics Machine Learning for Neonatal Jaundice Prediction</h3><p>I developed an integrated multi-omics machine-learning framework for neonatal jaundice risk prediction, unifying omics and clinical data, delivering explainable predictions, and deploying a clinician-oriented Streamlit application with containerised reproducibility.</p></div>
+        <div class="item"><h3>Pneumonia Detection Using Convolutional Neural Networks (CNNs)</h3><p>I developed and deployed a CNN-based deep learning model for pneumonia classification from chest X-ray images, applying transfer learning and Grad-CAM/SHAP to strengthen interpretability.</p></div>
+        <div class="item"><h3>Deep Learning Fashion MNIST Classification</h3><p>I implemented and evaluated neural network variants on the Fashion MNIST dataset, comparing activation functions and regularisation strategies using learning curves and performance tracking.</p></div>
+        <div class="item"><h3>Predicting Atmospheric Emissions Using Machine Learning Models</h3><p>I developed predictive models for nitrogen oxides estimation across London using LAEI geospatial data, PCA, Random Forest, and XGBoost.</p></div>
+        <div class="item"><h3>Data Quality Analysis and Cleansing of SIS Faculty Dataset</h3><p>I conducted data quality analysis and cleansing for a Student Information System dataset to create analysis-ready outputs for machine learning.</p></div>
+        <div class="item"><h3>Secure Client–Server Communication System</h3><p>I developed a secure Python client-server communication system supporting JSON, Pickle, and XML serialisation with robust message handling.</p></div>
+      </div>
+    </section>
+
+    <section id="publications" class="section sectionCard">
+      <h2>Publications & Thesis Work</h2>
+      <div class="grid2">
+        <div class="item"><h3>Research & Publications (In Preparation)</h3><div class="meta">2025–2026</div><p>Bilir S., Garron N., Kelm K. (2025). “Development of a Machine Learning Model and Software Platform for Multi-Omics-Based Prediction of Neonatal Jaundice Risk”. Target journal: Frontiers in AI – Healthcare Informatics (2026).</p></div>
+        <div class="item"><h3>Industrial Engineering Thesis</h3><div class="meta">2015–2016</div><p>“Kanban and Pull Production System Design under Lean Management”. Thesis work focusing on lean manufacturing, pull systems, and process design.</p></div>
+      </div>
+    </section>
+
+    <section id="certifications" class="section sectionCard">
+      <h2>Certifications</h2>
+      <div class="grid3">
+        <div class="item"><h3>Artificial Intelligence Programme</h3><p>University of Oxford</p></div>
+        <div class="item"><h3>Machine Learning with Scikit-Learn</h3><p>Advance Practices • Sep 2024</p></div>
+        <div class="item"><h3>The Data Science of Health Informatics</h3><p>Johns Hopkins University • Coursera • Jan 2026</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section sectionCard">
+      <h2>Contact</h2>
+      <div class="grid2">
+        <div class="item"><h3>Email</h3><p><a href="mailto:mrsinanbilir@gmail.com">mrsinanbilir@gmail.com</a></p><p class="meta">London, UK • Hybrid/remote roles</p></div>
+        <div class="item"><h3>Profiles</h3><p><a href="https://www.linkedin.com/in/sinanbilir/" target="_blank" rel="noreferrer">LinkedIn</a> • <a href="https://github.com/MrSiNun" target="_blank" rel="noreferrer">GitHub</a></p><p class="meta">A contact form can be added as a static-site mailto action or wired to a serverless endpoint without changing page layout.</p></div>
+      </div>
+    </section>
+
+    <footer>© 2026 Sinan Bilir. All rights reserved. Designed for recruiter readability and deployment as a static site.</footer>
+  </main>
+</body>
+</html>
